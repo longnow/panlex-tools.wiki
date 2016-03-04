@@ -9,3 +9,4 @@ You can find information about individual languages and serialization mark-up an
 * Japonic (Japanese)
 * Uralic
 * Uto-Aztecan
+* Artificial/Constructed
