@@ -1,6 +1,6 @@
 # Welcome to the panlex-tools wiki!
 
-You can find information about individual languages and serialization mark-up and annotation.
+You can find information about individual languages and [serialization](Serialization) mark-up and annotation.
 
 ### Language Families
 * [Indo European](Indo European) (Germanic, Romance, Balto-Slavic, Indo_Iranian, Celtic)
