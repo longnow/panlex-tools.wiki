@@ -1,4 +1,4 @@
-### _Language Name:_ English [English]
+## _Language Name:_ English [English]
 ### _Scripts:_ Latin
 ### _Parts of Speech:_ verb, noun, adj, adv, prep, det
 ***
