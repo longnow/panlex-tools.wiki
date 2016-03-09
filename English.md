@@ -13,14 +13,20 @@
 * Nouns marked for: Number, Person, Possessive
 
 ## Copula
-* to be ...,  be ... (Dictionary format removes "to be" or "be" accordingly)
+* to be ...,  be ... [Remove "to be" or "be" accordingly]
+
+## Indefinite pronouns
+* something|someone|somebody; something or someone; some (other) thing [Remove]
 
 ## Inchoatives
-* to become ..., become ... (Dictionary format removes "to"; add mcs with superclass art-316:Inchoative_of)
+* to become ..., become ... [Remove; add mcs with superclass art-316:Inchoative_of]
 
 ## Causatives
-* to make ..., make ... (Dictionary format removes "to"; add mcs with superclass art-316:Causative_of)
-* _Exceptions:_ make space, make room, make love, make out
+* to make ..., make ... [Remove "to"; add mcs with superclass art-316:Causative_of]
+* _exceptions:_ make space, make room, make love, make out
+
+## Hyponymy
+* (a) kind|type|sort|species of; k.o, k.o. [Remove; add mcs with superclass art-300:IsA]
 
 ## Other notes
-* Verbs in infinitive may be in the form "to _verb_". Dictionary format removes "to".
+* Verbs in infinitive may be in the form "to _verb_"; remove "to".
