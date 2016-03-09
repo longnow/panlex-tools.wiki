@@ -1,4 +1,4 @@
-# _Language Name:_ Kurdish [Kurdish]
+# _Language Name:_ Kurmancî [Kurdish]
 ### _Scripts:_ Latin, Arabic, Cyrillic, Yekgirtú
 ### _Parts of Speech:_
 ***
