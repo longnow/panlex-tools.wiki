@@ -9,7 +9,8 @@
 * *Indefinite:* a, an
 * *Definite:* the
 
-## Nouns marked for: Number, Person, Possessive
+## Inflection information
+* Nouns marked for: Number, Person, Possessive
 
 ## Copula
 * to be ...,  be ... (Dictionary format removes "to be" or "be" accordingly)
