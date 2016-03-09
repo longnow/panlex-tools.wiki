@@ -19,7 +19,7 @@
 
 ## Causatives
 * to make ..., make ... (Dictionary format removes "to"; add mcs with superclass art-316:Causative_of)
-** _Exceptions:_ make space, make room, make love, make out
+* * _Exceptions:_ make space, make room, make love, make out
 
 ## Other notes
 * Verbs in infinitive may be in the form "to _verb_". Dictionary format removes "to".
