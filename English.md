@@ -3,7 +3,7 @@
 * Latin
 
 ## Parts of Speech
-* verb, noun, adj, adv, prep, det
+* verb, noun, adj, adv, prep, det, conj
 
 ## Articles
 * *Indefinite:* a, an
