@@ -23,7 +23,8 @@ Gothic
 
 ## Balto-Slavic
 
-## Indo_Iranian
+## Indo-Iranian
+[Kurdish](Kurdish)
 
 ## Celtic
 Irish
