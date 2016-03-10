@@ -7,7 +7,7 @@
 
 ## Articles
 * *Indefinite:* a, an
-* _exceptions:_ a lot|bit|few|little|minute|same|while|posteriori|priori|fortiori
+* _exceptions:_ a lot|bit|few|little|minute|while|posteriori|priori|fortiori
 
 * *Definite:* the
 
