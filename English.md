@@ -7,6 +7,8 @@
 
 ## Articles
 * *Indefinite:* a, an
+* _exceptions:_ a lot|bit|few|little|minute|same|while|posteriori|priori|fortiori
+
 * *Definite:* the
 
 ## Inflection information
@@ -29,4 +31,5 @@
 * (a) kind|type|sort|species of; k.o, k.o. [Remove; add mcs with superclass art-300:IsA]
 
 ## Other notes
-* Verbs in infinitive may be in the form "to _verb_"; remove "to".
+* Verbs in infinitive may be in the form "to _verb_"; remove "to"
+* _exceptions:_ to there, to him/her/it/me/you/us, to 
