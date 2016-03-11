@@ -45,7 +45,7 @@
 
 ### West Slavic
 * Polish
-* Czech
+* [Czech](Czech)
 * Slovak
 
 ## Celtic
