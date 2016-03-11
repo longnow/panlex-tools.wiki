@@ -3,7 +3,19 @@
 * Latin
 
 ## Parts of Speech
-* verb, noun, adj, adv, prep, det, conj
+| POS | Common abbreviations|
+|---|---|
+| noun | n |
+| adjective | adj |
+| pronoun | pron |
+| numeral | num |
+| verb | v |
+| adverb | adv |
+| preposition | prep |
+| determiner | det |
+| conjunction | conj |
+| particle | prt |
+| interjection | interj |
 
 ## Articles
 * *Indefinite:* a, an
