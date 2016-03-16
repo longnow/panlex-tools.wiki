@@ -26,7 +26,7 @@
 * být ... [Remove]
 
 ## Indefinite pronouns
-* 
+* nějaký (some ~) [Remove]
 
 ## Inchoatives
 * 
