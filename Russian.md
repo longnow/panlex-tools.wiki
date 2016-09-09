@@ -23,6 +23,7 @@
 | transgressive | деепричастие |   |
 | expression/phrase | выражение |   |
 | figurative language | изобразительный слово | изобраз. слово |
+| obsolete |  | уст. |
 
 ## Articles
 * 
