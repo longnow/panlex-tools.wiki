@@ -21,9 +21,13 @@
 | interjection | междометие | межд. |
 | participle | причастие |   |
 | transgressive | деепричастие |   |
+| negative/negation operator | отрицание |  |
 | expression/phrase | выражение |   |
-| figurative language | изобразительный слово | изобраз. слово |
 | obsolete |  | уст. |
+| colloquial | разговорный | разг. |
+| pejorative | презрение | презр. |
+| figurative | переносное | перен. |
+| figurative word | изобразительный слово | изобраз. слово |
 
 ## Articles
 * 
