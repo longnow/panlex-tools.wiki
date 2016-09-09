@@ -17,15 +17,16 @@
 | interjection | междометие |   |
 | participle | причастие |   |
 | transgressive | деепричастие |   |
+| expression/phrase | выражение |   |
 
 ## Articles
-*
+* 
 
 ## Inflection information
 * 
 
 ## Copula
-* být ... [Remove]
+* 
 
 ## Indefinite pronouns
 * *something*: что-л (n/a), чего (g), чему (d), чем (i), чём (p)
