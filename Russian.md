@@ -7,17 +7,22 @@
 |---|---|---|
 | noun | имя существительное |   |
 | adjective | имя прилагательное |   |
-| pronoun | местоимение |   |
-| numeral | имя числительное |   |
+| pronoun | местоимение | мест. |
+| interrogative pronoun | вопросы местоимение | мест. вопр. |
+| personal pronoun | личное местоимение | мест. личн. |
+| numeral | имя числительное | числ. |
+| ordinal numeral |   | числ. разд. |
 | verb | глагол |   |
-| adverb | наречие |   |
+| adverb | наречие | нареч. |
 | preposition | предлог |   |
+| postposition | послелог |   |
 | conjunction | союз |   |
 | particle | частица |   |
-| interjection | междометие |   |
+| interjection | междометие | межд. |
 | participle | причастие |   |
 | transgressive | деепричастие |   |
 | expression/phrase | выражение |   |
+| figurative language | изобразительный слово | изобраз. слово |
 
 ## Articles
 * 
