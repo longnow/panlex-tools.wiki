@@ -5,8 +5,8 @@
 ## Parts of speech
 | POS (English) | POS | Common abbreviations |
 |---|---|---|
-| noun | имя существительное |   |
-| adjective | имя прилагательное |   |
+| noun | имя существительное | сущ. |
+| adjective | имя прилагательное | прил. |
 | pronoun | местоимение | мест. |
 | interrogative pronoun | вопросы местоимение | мест. вопр. |
 | personal pronoun | личное местоимение | мест. личн. |
@@ -24,10 +24,17 @@
 | negative/negation operator | отрицание |  |
 | expression/phrase | выражение |   |
 | obsolete |  | уст. |
+| polite | вежливый | вежл. |
+| rude | грубый | груб. |
 | colloquial | разговорный | разг. |
 | pejorative | презрение | презр. |
+| dergoatory | брань | бран. |
 | figurative | переносное | перен. |
 | figurative word | изобразительный слово | изобраз. слово |
+| suffix | суффикс | суф. |
+| question | вопрос | вопр. |
+| exclamation | восклицание | воскл. |
+| literary |  | кн. |
 
 ## Articles
 * 
