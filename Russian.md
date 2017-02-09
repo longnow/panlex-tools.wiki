@@ -13,6 +13,8 @@
 | numeral | имя числительное | числ. |
 | ordinal numeral |   | числ. разд. |
 | verb | глагол |   |
+| transitive verb | переходный глагол | перех. |
+| intransitive verb | непереходный глагол | неперех. |
 | adverb | наречие | нареч. |
 | preposition | предлог |   |
 | postposition | послелог |   |
