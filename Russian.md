@@ -25,7 +25,7 @@
 | transgressive | деепричастие |   |
 | negative/negation operator | отрицание |  |
 | expression/phrase | выражение |   |
-| obsolete |  | уст. |
+| obsolete/old-fashioned | устарелый | уст. |
 | polite | вежливый | вежл. |
 | rude | грубый | груб. |
 | colloquial | разговорный | разг. |
