@@ -57,7 +57,7 @@
 | automotive | автомобиль | авт. |
 | anatomy | анатомия | анат. |
 | anthropology | антропология | антр. |
-| archaeology | археология | археол. |
+| archeology | археология | археол. |
 | architecture | архитектура | архит. |
 | astronomy | астрономия | астр. |
 | biology | биология | биол. |
@@ -113,7 +113,6 @@
 | television | телевизор | телев. |
 | technology | технология | тех. |
 | topography | топография | топ. |
-| affirmative | утвердительный | утверд. |
 | pharmacology | фармакология | фарм. |
 | physics | физика | физ. |
 | physiology | физиология | физиол. |
