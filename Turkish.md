@@ -1,4 +1,4 @@
-# _Language Name:_ türkçe [Turkish]
+# _Language Name:_ Türkçe [Turkish]
 ## Scripts
 * 
 
