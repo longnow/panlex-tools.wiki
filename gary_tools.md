@@ -1,5 +1,6 @@
 # Gary's Toolset
 Documentation for tool found in directory `libpython/gary`
+
 ## Getting Started
 ### Entry objects
 The basic usage for these tools is to create an `entry` object and filters that operate on fields of the entry.
@@ -83,6 +84,7 @@ This example filters the `eng.text` field and `eng.pos` field. If a column is us
             print(entry)
 
 ## Documentation
+***
 
 ### Filter types
 + ***SimpleFilter*** - used when the text has no structure, useful for removing illegal chars, or modifying text. Not recommended for operations on the beginning or end of the text if the text is divided into synonyms.
