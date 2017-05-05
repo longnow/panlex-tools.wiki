@@ -92,13 +92,22 @@ This example filters the `eng.text` field and `eng.pos` field. If a column is us
 + ***PanlexSynonymFilter*** - used when data is already formatted in the serialized PanLex format (⫷ex⫸ and ⫷df⫸) or when tags need to be added. If there are no ex tags, they will be added.
 + ***PanlexExtractorFilter*** - same as `ExtractorFilter`, but uses PanLex-style tags.
 
-Note: when the `PanlexExtractorFilter` filter is used, it will not replace values in the extracted field. Instead, it will append them as synonyms. To remove data from the extracted field, use the `ExtractorFilter`.
+    Note: when the `PanlexExtractorFilter` filter is used, it will not replace values in the extracted field. Instead, it will append them as synonyms. To remove data from the extracted field, use the `ExtractorFilter`.
 
 ### miscellaneous functions
 + ***ignore_parens*** decorator - add to function to keep it from processing text inside parentheses (e.g. converting comas to synonym delimiter.
+
+Usage:
+
+    @ignore_parens
+    def my_text_function(text):...
+
 + ***increment_fileid***(*filename* ) - takes filename in format `XXX-0.txt` and increments number (does not need to be `.txt` file
 + ***pretag_ex***(*text* [,*uid* ]) - tags the text with the ⫷ex⫸
-+ ***pretag_df***(*text* ) - tags the text with the ⫷df⫸
-+ ***default_str***(*text* ) - converts *None* to empty string, otherwise returns same value
-+ ***get_plx_fields***(*text* ) - extracts triplet of ex-tag, text, property or classification data
-+ ***append_synonym***(*text* , *new_element* ) - append new item to list of items delimited by (‣)
++ ***pretag_df***(*text*) - tags the text with the ⫷df⫸
++ ***default_str***(*text*) - converts *None* to empty string, otherwise returns same value
++ ***get_plx_fields***(*text*) - extracts triplet of ex-tag, text, property or classification data
++ ***append_synonym***(*text* , *new_element*) - append new item to list of items delimited by (‣)
++ ***make_phonemic_rep***(*text*) - adds phonetic rep tags to text.
+    Ex: *⫷dpp:art-303⫸phonemicRep⫷dpp⫸ˈt͡ɬɪ.ŋɑn*
++ ***make_phonetic_rep***(*text* ) - same as above
