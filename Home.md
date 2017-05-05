@@ -11,7 +11,9 @@ You can find information about individual languages and [serialization](Serializ
 * Uto-Aztecan
 * Artificial/Constructed
 
-Individual tools page found in this repository
-[Ben's tools](ben_tools)
-[Gary's tools](gary_tools)
-[Alex's tools](alex_tools)
+***
+
+### Individual tools page found in this repository
+* [Ben's tools](ben_tools)
+* [Gary's tools](gary_tools)
+* [Alex's tools](alex_tools)
