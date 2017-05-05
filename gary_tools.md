@@ -84,7 +84,6 @@ This example filters the `eng.text` field and `eng.pos` field. If a column is us
             print(entry)
 
 ## Documentation
-***
 
 ### Filter types
 + ***SimpleFilter*** - used when the text has no structure, useful for removing illegal chars, or modifying text. Not recommended for operations on the beginning or end of the text if the text is divided into synonyms.
