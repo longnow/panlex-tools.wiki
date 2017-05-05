@@ -94,6 +94,10 @@ This example filters the `eng.text` field and `eng.pos` field. If a column is us
 Note: when the `PanlexExtractorFilter` filter is used, it will not replace values in the extracted field. Instead, it will append them as synonyms. To remove data from the extracted field, use the `ExtractorFilter`.
 
 ### miscellaneous functions
++ ***ignore_parens*** decorator - add to function to keep it from processing text inside parentheses (e.g. converting comas to synonym delimiter.
++ ***increment_fileid***(*filename* ) - takes filename in format `XXX-0.txt` and increments number (does not need to be `.txt` file
 + ***pretag_ex***(*text* [,*uid* ]) - tags the text with the ⫷ex⫸
-+ ***pretag_df***(*text*) - tags the text with the ⫷df⫸
-+ ***default_str***() - converts *None* to empty string.
++ ***pretag_df***(*text* ) - tags the text with the ⫷df⫸
++ ***default_str***(*text* ) - converts *None* to empty string, otherwise returns same value
++ ***get_plx_fields***(*text* ) - extracts triplet of ex-tag, text, property or classification data
++ ***append_synonym***(*text* , *new_element* ) - append new item to list of items delimited by (‣)
